@@ -1,9 +1,9 @@
 <div class="layout">
-  <div class="flex flex--col gap--small w--full">
+  <div class="flex flex--col flex--around gap--small w--full h--full">
   {% for v in viruses %}
-    <div class="flex flex--row portrait:flex--col flex--between w--full">
-      <span class="label">{{ v.name }}</span>
-      <span class="label portrait:label--small">{{ v.trend }} {{ v.change }}</span>
+    <div class="flex flex--row flex--between w--full">
+      <span class="title title--small lg:title--large no-shrink">{{ v.name }}</span>
+      <span class="label lg:label--large text--right">{{ v.trend }} {{ v.change | replace: ' %', '&nbsp;%' }}</span>
     </div>
   {% endfor %}
   </div>

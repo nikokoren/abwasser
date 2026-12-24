@@ -1,17 +1,19 @@
 <div class="layout">
-  <div class="grid grid--cols-3 portrait:grid--cols-1 gap">
+  <div class="grid grid--cols-3 portrait:grid--cols-1 gap h--full">
   {% for v in viruses %}
-    <div class="item">
+    <div class="item h--full">
       <div class="meta"></div>
-      <div class="content w--full">
-        <span class="label">{{ v.name }}</span>
-        <span class="value value--small lg:value--large">{{ v.trend }}</span>
+      <div class="content w--full h--full">
+        <span class="label lg:label--large">{{ v.name }}</span>
+        <span class="value value--small lg:value--xlarge">{{ v.trend }}</span>
         {% if v.points != "" %}
-        <svg viewBox="0 0 100 40" preserveAspectRatio="none" style="width:100%;height:90px;display:block">
-          <polyline points="{{ v.points }}" fill="none" stroke="black" stroke-width="2" vector-effect="non-scaling-stroke"/>
-        </svg>
+        <div class="grow h--min-0 w--full">
+          <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="w--full h--full">
+            <polyline points="{{ v.points }}" fill="none" stroke="black" stroke-width="2" vector-effect="non-scaling-stroke"/>
+          </svg>
+        </div>
         {% endif %}
-        <span class="description">{% if v.change != "" %}{{ v.change }} zur Vorwoche{% endif %} {% if v.date != "" %}(Stand {{ v.date }}){% endif %}</span>
+        <span class="description lg:description--xlarge">{% if v.change != "" %}{{ v.change }} zur Vorwoche{% endif %} {% if v.date != "" %}(Stand {{ v.date }}){% endif %}</span>
       </div>
     </div>
   {% endfor %}
