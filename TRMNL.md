@@ -8,11 +8,11 @@ https://raw.githubusercontent.com/nikokoren/abwasser/main/data/muenchen.json
 
 ## TRMNL
 
-1. Einen privaten Plugin-Eintrag mit dem Namen Abwassermonitoring anlegen. Das Symbol und den Beschreibungstext mit Quellenangabe aus settings übernehmen.
-2. Als Strategie Polling wählen und diese URL eintragen.
+1. Einen privaten Plugin-Eintrag mit dem Namen Abwassermonitor anlegen. Das Symbol und den Beschreibungstext mit Quellenangabe aus settings übernehmen.
+2. Als Strategie Polling und als Methode GET wählen. Die folgende URL als einzelne Zeile einfügen. Header und Body leer lassen. Ohne Standortwahl wird München geladen.
 
 ```text
-https://raw.githubusercontent.com/nikokoren/abwasser/main/data/{{ station }}.json
+https://cdn.jsdelivr.net/gh/nikokoren/abwasser@main/data/{{ station | default: 'muenchen' }}.json
 ```
 
 3. Den Inhalt von custom_fields.txt in Form Fields einfügen. München ist voreingestellt. Wenn sich die Standortliste ändert, das Feld erneut kopieren.

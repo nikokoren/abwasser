@@ -44,6 +44,15 @@ for site, s in d[d.datum >= limit].groupby("standort"):
     sites.append(site)
 
 pathlib.Path("custom_fields.txt").write_text(
-    "- keyname: station\n  name: Standort\n  field_type: select\n  default: \"muenchen\"\n  options:\n"
+    '''- keyname: author_bio
+  field_type: author_bio
+  name: About This Plugin
+  description: |
+    Verfolge die Viruslast von SARS-CoV-2, Influenza und RSV im Abwasser deiner Messstelle.<br><br>
+    Daten aus <a href="https://github.com/robert-koch-institut/Abwassersurveillance_AMELAG">Abwassersurveillance AMELAG</a> von Robert Koch-Institut und Umweltbundesamt unter <a href="https://creativecommons.org/licenses/by/4.0/deed.de">CC BY 4.0</a>. Eigene Trendberechnung und Darstellung.
+  category: environment,analytics
+  github_url: https://github.com/nikokoren/abwasser
+'''
+    + "- keyname: station\n  name: Standort\n  field_type: select\n  default: \"muenchen\"\n  options:\n"
     + "".join(f"    - \"{x}\": \"{slug(x)}\"\n" for x in sorted(sites)))
 print(len(sites), "sites, data up to", newest.date())
