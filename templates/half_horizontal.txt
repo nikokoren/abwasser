@@ -6,14 +6,22 @@
       <div class="content w--full h--full">
         <span class="label lg:label--large">{{ v.name }}</span>
         <span class="value value--small lg:landscape:value--large lg:portrait:value--base">{{ v.trend }}</span>
+        {% if v.change != "" %}
+        <span class="description lg:description--xlarge">{{ v.change }} zur Vorwoche</span>
+        {% endif %}
         {% if v.points != "" %}
         <div class="grow h--min-0 w--full">
           <svg viewBox="0 0 100 40" preserveAspectRatio="none" class="w--full h--full">
             <polyline points="{{ v.points }}" fill="none" stroke="black" stroke-width="2" vector-effect="non-scaling-stroke"/>
           </svg>
         </div>
+        <div class="flex flex--row flex--between gap--none w--full">
+          <span class="description lg:description--large">−6 Monate</span>
+          <span class="description lg:description--large">{{ v.date }}</span>
+        </div>
+        {% elsif v.date != "" %}
+        <span class="description lg:description--large">Stand {{ v.date }}</span>
         {% endif %}
-        <span class="description lg:description--xlarge">{% if v.change != "" %}{{ v.change }} zur Vorwoche{% endif %} {% if v.date != "" %}(Stand {{ v.date }}){% endif %}</span>
       </div>
     </div>
   {% endfor %}
