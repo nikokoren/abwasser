@@ -7,7 +7,7 @@ jobs:
   build:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - run: git clone --depth 1 https://github.com/robert-koch-institut/Abwassersurveillance_AMELAG amelag
       - run: pip install pandas && rm -rf data && python build.py
       - run: |

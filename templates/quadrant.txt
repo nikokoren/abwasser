@@ -1,14 +1,14 @@
 <div class="layout">
   <div class="flex flex--col gap--small w--full">
   {% for v in viruses %}
-    <div class="flex flex--row flex--between w--full">
+    <div class="flex flex--row portrait:flex--col flex--between w--full">
       <span class="label">{{ v.name }}</span>
-      <span class="label">{{ v.trend }} {{ v.change }}</span>
+      <span class="label portrait:label--small">{{ v.trend }} {{ v.change }}</span>
     </div>
   {% endfor %}
   </div>
 </div>
 <div class="title_bar">
-  <span class="title">Abwassermonitoring · RKI</span>
-  <span class="instance">{{ site }}</span>
+  <span class="title portrait:hidden">RKI</span>
+  <span class="instance text--small">{{ site }}</span>
 </div>
