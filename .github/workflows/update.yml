@@ -1,0 +1,19 @@
+name: update
+on:
+  schedule: [{cron: "17 6 * * *"}]
+  workflow_dispatch:
+permissions: {contents: write}
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: git clone --depth 1 https://github.com/robert-koch-institut/Abwassersurveillance_AMELAG amelag
+      - run: pip install pandas && rm -rf data && python build.py
+      - run: |
+          rm -rf amelag
+          git config user.name bot
+          git config user.email bot@users.noreply.github.com
+          git add -A data custom_fields.txt
+          git diff --cached --quiet || git commit -m "data update"
+          git push

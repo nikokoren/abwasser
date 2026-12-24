@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 128 128">
+  <title>Abwassermonitoring</title>
+  <g fill="#F8654B">
+    <circle cx="64" cy="64" r="56" fill="none" stroke="#F8654B" stroke-width="10"/>
+    <path d="M14 85 C50 59 72 117 114 79 A52 52 0 0 1 14 85Z"/>
+    <g transform="translate(64 51) rotate(12) scale(.92)">
+      <path fill-rule="evenodd" d="M0-19a19 19 0 1 1 0 38a19 19 0 1 1 0-38
+        M-7-10a5 5 0 1 0 0 10a5 5 0 1 0 0-10
+        M7-6a3 3 0 1 0 0 6a3 3 0 1 0 0-6
+        M2 4a4 4 0 1 0 0 8a4 4 0 1 0 0-8"/>
+      <path transform="rotate(0)" d="M-7-17Q-1-20-4-24A5 5 0 1 1 4-24Q1-20 7-17Z"/>
+      <path transform="rotate(45)" d="M-7-17Q-1-20-4-24A5 5 0 1 1 4-24Q1-20 7-17Z"/>
+      <path transform="rotate(90)" d="M-7-17Q-1-20-4-24A5 5 0 1 1 4-24Q1-20 7-17Z"/>
+      <path transform="rotate(135)" d="M-7-17Q-1-20-4-24A5 5 0 1 1 4-24Q1-20 7-17Z"/>
+      <path transform="rotate(180)" d="M-7-17Q-1-20-4-24A5 5 0 1 1 4-24Q1-20 7-17Z"/>
+      <path transform="rotate(225)" d="M-7-17Q-1-20-4-24A5 5 0 1 1 4-24Q1-20 7-17Z"/>
+      <path transform="rotate(270)" d="M-7-17Q-1-20-4-24A5 5 0 1 1 4-24Q1-20 7-17Z"/>
+      <path transform="rotate(315)" d="M-7-17Q-1-20-4-24A5 5 0 1 1 4-24Q1-20 7-17Z"/>
+    </g>
+  </g>
+</svg>

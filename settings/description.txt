@@ -1,0 +1,5 @@
+Verfolge die Viruslast von SARS-CoV-2, Influenza und RSV im Abwasser deiner Messstelle.
+
+Daten aus „Abwassersurveillance AMELAG“ von Robert Koch-Institut und Umweltbundesamt. Eigene Trendberechnung und Darstellung.
+https://github.com/robert-koch-institut/Abwassersurveillance_AMELAG
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
